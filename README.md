@@ -1,1 +1,1 @@
-THIS IS NOT A VIRUS IT WAS CREATED WITH CLAUDE CODE
+This was created by Claude AI
